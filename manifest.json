@@ -1,0 +1,20 @@
+JSON
+
+{
+  "name": "HAMID BOXING & SELF DEFENSE",
+  "short_name": "HAMID BOXING",
+  "description": "Learn Boxing, Kickboxing and Self Defense",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101010",
+  "theme_color": "#c90000",
+  "orientation": "portrait",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
