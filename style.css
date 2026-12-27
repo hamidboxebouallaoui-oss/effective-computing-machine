@@ -1,0 +1,68 @@
+CSS
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101010;
+  color: white;
+  direction: rtl;
+}
+
+header {
+  background: #c90000;
+  padding: 25px 15px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+header p {
+  margin-top: 8px;
+  color: #eeeeee;
+}
+
+main {
+  padding: 20px;
+}
+
+h2 {
+  color: #ff3030;
+  margin-bottom: 15px;
+}
+
+.section {
+  background: #202020;
+  padding: 18px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #383838;
+}
+
+button {
+  background: #d00000;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:active {
+  background: #900000;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #aaaaaa;
+}
